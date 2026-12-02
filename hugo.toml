@@ -4,6 +4,7 @@ title = 'VINEGARSYNDROME'
 theme = 'vinsyn-archie'
 copyright = "🄯 VINEGARSYNDROME CC BY-SA 4.0"
 enableRobotsTXT = true
+timeZone = 'Australia/Melbourne'
 # pygmentsstyle = "monokai"
 # pygmentscodefences = true
 # pygmentscodefencesguesssyntax = true
