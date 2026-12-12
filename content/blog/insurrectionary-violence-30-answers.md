@@ -1,5 +1,5 @@
 ---
-title: Thirty Answers for Insurrectionary Violence
+title: 30 Answers for Insurrectionary Violence.
 description: Get hype.
 pubdate: 2026-12-12
 lastmod: 2026-12-12
